@@ -1,5 +1,7 @@
 # Nero Quote Builder
 
+[![Nero Quote Builder MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/quote-builder/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/quote-builder)
+
 Turns a UK tradesperson's site visit into a priced, VAT-correct quote with a branded PDF and a phone page the customer accepts in one tap. For electricians, plumbers and heating engineers, builders, roofers and decorators.
 
 **Endpoint:** `https://quote-builder.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
@@ -31,6 +33,7 @@ Every tool carries a plain title and the read-only, destructive and open-world h
 - **Claude (web or desktop):** Settings, Connectors, Add custom connector, paste the endpoint.
 - **ChatGPT:** Settings, Apps and connectors, Advanced settings, switch on Developer mode, then Create, paste the endpoint, No authentication.
 - **Claude Code:** `claude mcp add --transport http quote-builder https://quote-builder.nerolabs.workers.dev/mcp`
+- **Cline:** add `"quote-builder": { "type": "streamableHttp", "url": "https://quote-builder.nerolabs.workers.dev/mcp" }` under `mcpServers` in cline_mcp_settings.json (see llms-install.md).
 - **Gemini CLI:** `gemini extensions install https://github.com/Nero-Engine/quote-builder-mcp`
 - **Cursor, VS Code, Windsurf and others:**
 
