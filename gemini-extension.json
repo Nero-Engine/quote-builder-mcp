@@ -1,0 +1,12 @@
+{
+  "name": "quote-builder",
+  "version": "0.2.0",
+  "description": "VAT-correct trade quotes with a branded PDF and one-tap customer accept, for UK trades' AI",
+  "mcpServers": {
+    "quote-builder": {
+      "httpUrl": "https://quote-builder.nerolabs.workers.dev/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
